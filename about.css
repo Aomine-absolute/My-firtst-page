@@ -1,0 +1,21 @@
+ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+}
+
+li {
+    display: inline-block;
+    margin-right: 120px;
+}
+
+a {
+    color: rgb(125, 89, 158);
+    text-decoration: none;
+}
+
+.content {
+    display: block
+    text-align: center
+    font-size: 0.8em;
+}

@@ -1,0 +1,49 @@
+ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+}
+
+li {
+    display: inline-block;
+    margin-right: 120px;
+}
+
+a {
+    color: rgba(75, 7, 82, 0.726);
+    text-decoration: none;
+}
+
+a:hover {
+    color: royalblue
+    text-decoration: underline;
+}
+
+
+.content {
+    display: block;
+    text-again: center;
+    font-size: 0.85em;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
